@@ -1,4 +1,3 @@
-# Module directory feature for playframework.com
 ## Implementation Flow
 ### 1.0 Login (Developer, Admin)
 
