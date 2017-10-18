@@ -1,10 +1,13 @@
 ## Implementation Flow
 ### 1.0 Login (Developer, Admin)
 
+![mock login button place](https://preview.ibb.co/nk111R/login.png)
+
 **1.1 A user can login using GitHub**
 * Login button on the playframework.com to log into the account. 
 * User uses his github account to login.
 * On success login, user will be directed to his profile page.
+
 > Github username is added to the local database at user’s first login.
 
 > Default user type is non-admin user
@@ -12,6 +15,8 @@
 ***
 
 ### 2.0 Profile Page (Developer, Admin)
+
+![profile screen](https://preview.ibb.co/fBjcam/2017_10_10.png)
 
 **2.1 A module developer can submit a new module for approval**
 * Click “Submit a New Module” button
@@ -29,6 +34,9 @@
 ***
 
 ### 3.0 Module Dashboard (Developer, Admin)
+
+![module dashboard](https://preview.ibb.co/kOJEMR/Module_Dashboard.png)
+
 **3.1 A module developer can edit approved modules**
 * A module developer can specify the name, description, author, GitHub repo, ivy organization/artifactId and required resolvers for a module
 
