@@ -1,4 +1,4 @@
-## Implementation Flow
+# Implementation Flow
 ### 1.0 Login (Developer, Admin)
 
 ![mock login button place](https://preview.ibb.co/nk111R/login.png)
@@ -72,3 +72,19 @@
 ### 5.0 Module Page (End User)
 **5.1 An end user can view a module, the current version, and its version history**
 * Module’s information along with download button for each version (similar to the existing 1.x module directory’s module page)
+
+
+
+***
+
+# Recording Users and Module Information
+
+Existing mysql database can be used.
+In the current implementation for 1.x module directory, there are 2 tables for a Module (Module table) and for each module version (ModuleRelease table).
+For 2.x module directory, We have to create separate tables for Modules, Module versions, Module contributors and Users.
+
+**Sample ERD**
+
+![sample erd](https://preview.ibb.co/buRtgR/erd.png)
+
+We can use the same concept of 1.x module directory to get the **download link** and **documentation link** directory. That is modules are uploaded in a specific format where it can be identified using module name and module version.
